@@ -14,7 +14,7 @@ export default function ContactPage() {
       <section className="py-12 px-4 flex flex-col items-center bg-gray-900">
         <h1 className="font-serif text-4xl md:text-5xl text-emerald-300 mb-4 text-center">Contact Brian Mwiruki</h1>
         <p className="text-white/90 max-w-2xl text-center mb-6 text-lg">
-          Ready to start your next project, need expert advice, or want to discuss a business opportunity? I'm here to help! Fill out the form below or reach out directly for a prompt response.
+          Ready to start your next project, need expert advice, or want to discuss a business opportunity? I&apos;m here to help! Fill out the form below or reach out directly for a prompt response.
         </p>
       </section>
       <ContactSection />

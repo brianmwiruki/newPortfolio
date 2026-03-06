@@ -11,7 +11,7 @@ export const TapeSection = () => {
           <FaHandshake className="ml-2 animate-pulse" />
         </span>
         <span className="inline-flex items-center gap-2 text-white/80 font-medium text-base md:text-lg px-4">
-          Let's build something exceptional together — <a href="#contact" className="underline underline-offset-4 text-emerald-300 hover:text-white transition">Contact me</a>
+          Let&apos;s build something exceptional together — <a href="#contact" className="underline underline-offset-4 text-emerald-300 hover:text-white transition">Contact me</a>
         </span>
       </div>
       <style jsx>{`

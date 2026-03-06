@@ -1,6 +1,6 @@
 import { visionTool } from '@sanity/vision'
 import { defineConfig } from 'sanity'
-import { structureTool } from 'sanity/structure'
+import { deskTool } from 'sanity/desk'
 
 import { apiVersion, dataset, projectId } from './src/sanity/env'
 import { schema } from './src/sanity/schemaTypes'
@@ -12,7 +12,7 @@ export default defineConfig({
   dataset,
   schema,
   plugins: [
-    structureTool({ structure }),
+    deskTool({ structure }),
     visionTool({ defaultApiVersion: apiVersion }),
   ],
 }) 

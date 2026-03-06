@@ -76,7 +76,7 @@ export const HeroSection = () => {
               hover:bg-emerald-300 hover:text-gray-900 hover:shadow-2xl hover:scale-105 active:scale-95"
           >
             <span>👋🏽</span>
-            <span>Let's Connect</span>
+            <span>Let&apos;s Connect</span>
           </button>
         </div>
       </div>
